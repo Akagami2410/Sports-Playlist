@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1 group-title="Cricket",Willow (720p) - Ayna
+https://tvsen5.aynaott.com/willowhd/index.m3u8
+#EXTINF:-1 group-title="Cricket",Willow Sports (1080p) - Feed 1
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+#EXTINF:-1 group-title="Cricket",Willow (720p) - Backup 1
+http://tvsen5.aynascope.net/willowhd/index.m3u8
+#EXTINF:-1 group-title="Cricket",Willow (720p) - Backup 2
+http://tvsen7.aynascope.net/rEBp38Ax/index.m3u8
+#EXTINF:-1 group-title="Cricket",Willow (720p) - Backup 3 [Geo-blocked]
+https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
+#EXTINF:-1 group-title="Cricket",Willow Sports (1080p) - Feed 2
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
+#EXTINF:-1 group-title="Cricket",Willow Sports (720p) - Feed 3
+https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
+#EXTINF:-1 group-title="Cricket",Willow Sports (1080p) - Fire TV [Geo-blocked]
+https://amg01269-amg01269c1-firetv-us-5377.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Cricket",Willow Sports (1080p) - SportsTribal [Geo-blocked]
+https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
+#EXTINF:-1 group-title="Cricket",Willow Sports (1080p) - DistroTV [Geo-blocked]
+https://amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv/playlist/amg01269-willowtvfast-willowplus-distrotvus/playlist.m3u8
+#EXTINF:-1 group-title="Cricket",Cricket Gold (1080p) - Feed 1
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+#EXTINF:-1 group-title="Cricket",Cricket Gold (1080p) - Feed 2
+https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8
+#EXTINF:-1 group-title="Cricket",Cricket Gold (1080p) - Feed 3
+https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
+#EXTINF:-1 group-title="Sports",Sony Sports Ten 3 Hindi (1080p)
+https://r2.amml.in/sony-ten-3-hd/live.m3u8
